@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #111111;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  /* Notice height: 100% is GONE so the window can scroll! */
+  overflow-x: hidden;
+  background-color: #111111;
+}
